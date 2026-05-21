@@ -1,2 +1,15 @@
-# MzansiPayrollSystem
-A Windows Forms Payroll Application that calculates contractor gross pay, UIF, PAYE, membership deductions, and net pay with input validation and error handling.
+# Mzansi Payroll System
+
+This is a Windows Forms application that calculates contractor payroll.
+
+## Features
+- Gross Pay calculation
+- UIF, PAYE, Membership deductions
+- Net Pay calculation
+- Input validation
+- Reset and Exit functions
+
+## How to Use
+1. Enter hours worked
+2. Enter dependents
+3. Click Calculate
